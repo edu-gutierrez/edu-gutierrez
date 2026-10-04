@@ -1,10 +1,22 @@
-# Portafolio de Proyectos Personales
+# Portafolio de Proyectos
 
 > *Lee esto en [Inglés](README.md)*
 
-Este repositorio es una colección de proyectos que he programado durante mis estudios de **Ingeniería Informática**. Mi objetivo es aplicar mis conocimientos para construir diversas aplicaciones.
+Una colección de proyectos desarrollados durante mis estudios de **Ingeniería Informática** y en hackathons, con trabajos personales y colaborativos en inteligencia artificial, algoritmos, gráficos y desarrollo de videojuegos.
 
 ## Proyectos Realizados
+
+### [Twinhale — Ganador de RespiraHackathon](https://github.com/edu-gutierrez/twinhale)
+
+Prototipo de gemelo digital para asma desarrollado en equipo durante las 50 horas de RespiraHackathon, organizado por **AstraZeneca y CIBERES**. **Primer premio del reto de asma.**
+
+* **Tech Stack:** Python, React, TypeScript, FastAPI, XGBoost, scikit-learn, SHAP.
+* **Detalles:**
+  * Cuatro modelos predictivos entrenados en **MareNostrum (Barcelona Supercomputing Center)** e integrados en un dashboard interactivo para explorar perfiles y comparar escenarios.
+  * **IA explicable:** Contribuciones SHAP y **Twinie**, un asistente contextual que explica componentes del dashboard seleccionados con el ratón.
+  * Alertas de revisión clínica basadas en reglas y consulta de interacciones entre medicamentos.
+  * Reformulación del objetivo inicial de predicción de respuesta al tratamiento según los datos disponibles, seleccionando las variables con aclaraciones clínicas de una experta en asma.
+* **Repositorio:** Presentación del proyecto; el código fuente y los datos clínicos se mantienen privados.
 
 ### [Neural Othello](https://github.com/edu-gutierrez/neural-othello)
 

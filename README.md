@@ -1,10 +1,22 @@
-# Portfolio of personal projects
+# Project Portfolio
 
 > *Read this in [Spanish](README_es.md)*
 
-This repo is a collection of projects I programmed during my studies of **Computer Science**. My objectives are to apply the knowledge earned to build different applications.
+A collection of projects developed during my **Computer Science** studies and through hackathons, including personal and collaborative work in artificial intelligence, algorithms, graphics and game development.
 
 ## Projects Done
+
+### [Twinhale — RespiraHackathon Winner](https://github.com/edu-gutierrez/twinhale)
+
+Asthma digital twin prototype developed in a team during the 50-hour RespiraHackathon, organised by **AstraZeneca and CIBERES**. **First prize in the asthma challenge.**
+
+* **Tech Stack:** Python, React, TypeScript, FastAPI, XGBoost, scikit-learn, SHAP.
+* **Details:**
+  * Four predictive models trained on **MareNostrum (Barcelona Supercomputing Center)**, integrated into an interactive dashboard for exploring patient profiles and comparing scenarios.
+  * **Explainable AI:** SHAP contributions and **Twinie**, a contextual assistant that explains dashboard components selected with the mouse.
+  * Rule-based clinical review alerts and medication interaction lookup.
+  * Reframed the initial treatment-response prediction goal around the available data, selecting model inputs with clinical clarification from an asthma expert.
+* **Repository:** Project showcase; source code and clinical data remain private.
 
 ### [Neural Othello](https://github.com/edu-gutierrez/neural-othello)
 
