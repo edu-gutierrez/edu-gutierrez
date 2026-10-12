@@ -38,6 +38,17 @@ UCI chess engine written in C++ from scratch to learn how chess engines work und
   * **Evaluation:** Tapered Eval (interpolates between middlegame and endgame) with PeSTO Tables.
   * **Architecture:** Bitboards, make/unmake architecture (~2.5M nodes/s), Incremental Zobrist Hashing, and Transposition Tables.
 
+### [Microsoft Minesweeper Solver](https://github.com/edu-gutierrez/minesweeper-solver-4microsoft)
+
+Python bot that reads the screen and plays all five Microsoft Minesweeper daily challenge modes. Started during a power cut after discovering the challenges, and built in approximately 24 hours.
+
+* **Tech Stack:** Python, OpenCV, NumPy, SciPy/HiGHS, Tesseract OCR, PyAutoGUI.
+* **Details:**
+  * **Computer Vision:** Automatic grid detection, number templates, OCR fallback and caching of unchanged cells.
+  * **Reasoning:** Minesweeper deduction rules, binary constraint solving and exact mine probabilities, with approximate guessing when exact counting exceeds its budget.
+  * **Automation:** Plays individual games and navigates daily challenges, verifying actions and recovering missed clicks.
+  * **Testing:** 203 automated tests and gameplay GIFs demonstrating all five modes.
+
 ### [Blackjack Q-Learning](https://github.com/edu-gutierrez/blackjack-rl)
 
 Reinforcement Learning agent that learns the optimal way to play Blackjack by self play.

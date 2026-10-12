@@ -38,6 +38,17 @@ Motor de ajedrez UCI escrito en C++ desde cero para aprender el funcionamiento i
   * **Evaluación:** Tapered Eval (interpola entre medio juego y finales) con Tablas PeSTO.
   * **Arquitectura:** Bitboards, arquitectura make/unmake (~2.5M nodos/s), Hashing de Zobrist incremental y Tablas de Transposición.
 
+### [Microsoft Minesweeper Solver](https://github.com/edu-gutierrez/minesweeper-solver-4microsoft)
+
+Bot en Python que lee la pantalla y juega los cinco modos de desafíos diarios de Microsoft Minesweeper. Surgió durante un apagón, después de descubrir los desafíos, y lo construí en aproximadamente 24 horas.
+
+* **Tech Stack:** Python, OpenCV, NumPy, SciPy/HiGHS, Tesseract OCR, PyAutoGUI.
+* **Detalles:**
+  * **Visión por computador:** Detección automática de la cuadrícula, plantillas de números, OCR como alternativa y caché de casillas sin cambios.
+  * **Razonamiento:** Reglas de deducción del Buscaminas, restricciones binarias y probabilidades exactas de minas, con apuestas aproximadas cuando el cálculo exacto supera su presupuesto.
+  * **Automatización:** Juega partidas y recorre desafíos diarios, verificando las acciones y recuperando clics no registrados.
+  * **Pruebas:** 203 pruebas automatizadas y GIFs del bot jugando los cinco modos.
+
 ### [Blackjack Q-Learning](https://github.com/edu-gutierrez/blackjack-rl)
 
 Agente de Reinforcement Learning autónomo que aprende la estrategia óptima de Blackjack mediante auto-juego.
