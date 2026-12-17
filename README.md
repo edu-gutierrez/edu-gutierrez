@@ -4,6 +4,8 @@
 
 A collection of projects developed during my **Computer Science** studies and through hackathons, including personal and collaborative work in artificial intelligence, algorithms, graphics and game development.
 
+**Website:** [edu-gutierrez.github.io](https://edu-gutierrez.github.io/)
+
 ## Projects Done
 
 ### [Twinhale — RespiraHackathon Winner](https://github.com/edu-gutierrez/twinhale)
